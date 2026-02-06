@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="Acrobite_CookiePolicy::cookie_policy" title="Cookie Policy" module="Acrobite_CookiePolicy" sortOrder="100" resource="Acrobite_CookiePolicy::cookie_policy"/>
+        <add id="Acrobite_CookiePolicy::cookie" title="Cookies" module="Acrobite_CookiePolicy" sortOrder="10" parent="Acrobite_CookiePolicy::cookie_policy" action="cookiepolicy/cookie/index" resource="Acrobite_CookiePolicy::cookie"/>
+        <add id="Acrobite_CookiePolicy::group" title="Cookie Groups" module="Acrobite_CookiePolicy" sortOrder="20" parent="Acrobite_CookiePolicy::cookie_policy" action="cookiepolicy/group/index" resource="Acrobite_CookiePolicy::group"/>
+        <add id="Acrobite_CookiePolicy::log" title="Consent Logs" module="Acrobite_CookiePolicy" sortOrder="30" parent="Acrobite_CookiePolicy::cookie_policy" action="cookiepolicy/log/index" resource="Acrobite_CookiePolicy::log"/>
+    </menu>
+</config>
